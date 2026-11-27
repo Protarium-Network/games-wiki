@@ -2,12 +2,12 @@
 Welcome to Protarium Games Wiki !
 
 # Non-NEX Games
-- [BLACK-OPS-2]()
-- [COD-GHOSTS]()
-- [FIFA-13]()
-- [RAYMAN-LEGENDS]()
-- [WATCH-DOGS]()
-- [NEED-FOR-SPEED-MOST-WANTED-U]()
+- [Call Of Duty: Black Ops II]()
+- [Call Of Duty: Ghosts]()
+- [FIFA 13]()
+- [Rayman Legends]()
+- [Watch Dogs]()
+- [Need for Speed Most Wanted U]()
 
 # NEX Games
-- [WII-SPORTS-CLUB]()
+- [Wii Sports Club]()
