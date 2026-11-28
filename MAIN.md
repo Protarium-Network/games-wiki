@@ -2,17 +2,17 @@
 Welcome to Protarium Games Wiki !
 
 # Non-NEX Games
-- [Call Of Duty: Black Ops II](/tree/main/BLACK-OPS-2.md)
-- [Call Of Duty: Ghosts]()
-- [FIFA 13]()
-- [Rayman Legends]()
-- [Watch Dogs]()
-- [Need for Speed Most Wanted U]()
-- [NBA2K13]()
-- [Just Dance]()
-- [Assasin's Creed]()
+- [Call Of Duty: Black Ops II](BLACK-OPS-2.md)
+- [Call Of Duty: Ghosts](COD-GHOSTS.md)
+- [FIFA 13](FIFA-13.md)
+- [Rayman Legends](RAYMAN-LEGENDS.md)
+- [Watch Dogs](WATCH-DOGS.md)
+- [Need for Speed Most Wanted U](NFS-U.md)
+- [NBA2K13](NBA2K13.md)
+- [Just Dance](JUST-DANCE.md)
+- [Assasin's Creed](ASSASINS-CREED.md)
 
 # NEX Games
-- [Wii Sports Club]()
-- [Nano Assault Neo]()
-- [Loas Reavers]()
+- [Wii Sports Club](WII-SPORTS-CLUB.md)
+- [Nano Assault Neo](NANO-ASSAULT-NEO.md)
+- [Lost Reavers](LOST-REAVERS.md)
