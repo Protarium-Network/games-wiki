@@ -2,7 +2,7 @@
 Welcome to Protarium Games Wiki !
 
 # Non-NEX Games
-- [Call Of Duty: Black Ops II]()
+- [Call Of Duty: Black Ops II](/tree/main/BLACK-OPS-2.md)
 - [Call Of Duty: Ghosts]()
 - [FIFA 13]()
 - [Rayman Legends]()
