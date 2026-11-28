@@ -8,6 +8,11 @@ Welcome to Protarium Games Wiki !
 - [Rayman Legends]()
 - [Watch Dogs]()
 - [Need for Speed Most Wanted U]()
+- [NBA2K13]()
+- [Just Dance]()
+- [Assasin's Creed]()
 
 # NEX Games
 - [Wii Sports Club]()
+- [Nano Assault Neo]()
+- [Loas Reavers]()
